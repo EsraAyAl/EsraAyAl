@@ -36,13 +36,14 @@
 ## Connect With Me
 <p align="center">
   <a href="https://www.linkedin.com/in/esra-sen-aa9b93227/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Esra%20Sen-blue?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:esraozturksen@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
   </a>
 </p>
 
 <p align="center"><strong>Thanks for visiting!</strong></p>
+
 
 
