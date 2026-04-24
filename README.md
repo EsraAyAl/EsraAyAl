@@ -9,7 +9,7 @@
   Data Scientist </h2>
 
 <p align="center">
-  passionate about creating insights from complex complex datasets using Excel, PowerBI, Tableau, SQL and Phyton
+  passionate about creating insights from complex datasets using Excel, PowerBI, Tableau, SQL and Phyton
 </p>
 
 ## GitHub Stats
